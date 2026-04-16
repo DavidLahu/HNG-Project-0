@@ -144,13 +144,13 @@ uvicorn app.main:app --reload
 Base URL:
 
 ```
-https://your-deployment-url
+https://hng-project-0-production.up.railway.app/
 ```
 
 Example:
 
 ```
-https://your-deployment-url/api/classify?name=john
+https://hng-project-0-production.up.railway.app//api/classify?name=john
 ```
 
 ---
